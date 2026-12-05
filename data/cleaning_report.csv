@@ -1,0 +1,41 @@
+ticker,reason,detail
+BST.WA,cena <= 0,268 sesji
+APL.WA,mała płynność,55.5% sesji bez handlu
+CCE.WA,mała płynność,55.2% sesji bez handlu
+RHD.WA,mała płynność,44.8% sesji bez handlu
+KPD.WA,mała płynność,42.8% sesji bez handlu
+PBG.WA,mała płynność,37.5% sesji bez handlu
+PBF.WA,mała płynność,33.5% sesji bez handlu
+TRI.WA,mała płynność,29.1% sesji bez handlu
+SFG.WA,mała płynność,28.6% sesji bez handlu
+QNT.WA,mała płynność,28.2% sesji bez handlu
+KMP.WA,mała płynność,28.1% sesji bez handlu
+RAF.WA,mała płynność,26.1% sesji bez handlu
+SWG.WA,mała płynność,25.0% sesji bez handlu
+SHG.WA,mała płynność,24.0% sesji bez handlu
+MZA.WA,mała płynność,23.4% sesji bez handlu
+WXF.WA,mała płynność,21.1% sesji bez handlu
+SKL.WA,mała płynność,20.8% sesji bez handlu
+ATS.WA,skok ceny,"5 przypadków, największy +1889% (2022-01-18)"
+BDF.WA,skok ceny,"3 przypadków, największy -65% (2024-08-23)"
+BRS.WA,skok ceny,"1 przypadków, największy +56% (2010-01-05)"
+CEZ.WA,skok ceny,"10 przypadków, największy +279% (2023-06-27)"
+DGA.WA,skok ceny,"2 przypadków, największy +57% (2010-10-14)"
+ECB.WA,skok ceny,"1 przypadków, największy -55% (2023-06-22)"
+EFK.WA,skok ceny,"1 przypadków, największy +57% (2020-10-20)"
+EGO.WA,skok ceny,"1 przypadków, największy +56% (2022-12-23)"
+EKP.WA,skok ceny,"25 przypadków, największy +537% (2014-03-18)"
+ENI.WA,skok ceny,"1 przypadków, największy +52% (2023-07-03)"
+FON.WA,skok ceny,"4 przypadków, największy +198% (2023-12-19)"
+GTN.WA,skok ceny,"2 przypadków, największy +269% (2012-01-05)"
+HRS.WA,skok ceny,"1 przypadków, największy +50% (2012-08-24)"
+IDM.WA,skok ceny,"1 przypadków, największy +50% (2014-07-23)"
+IPO.WA,skok ceny,"1 przypadków, największy +55% (2025-07-30)"
+KCI.WA,skok ceny,"2 przypadków, największy +100% (2014-12-30)"
+KOM.WA,skok ceny,"1 przypadków, największy -54% (2020-03-10)"
+LBW.WA,skok ceny,"2 przypadków, największy +66% (2022-02-24)"
+LGL.WA,skok ceny,"1 przypadków, największy +53% (2020-04-09)"
+MIR.WA,skok ceny,"4 przypadków, największy +137% (2011-12-16)"
+RDN.WA,skok ceny,"1 przypadków, największy +53% (2024-01-03)"
+RMK.WA,skok ceny,"1 przypadków, największy +94% (2026-10-07)"
+SNW.WA,skok ceny,"1 przypadków, największy +57% (2020-04-22)"

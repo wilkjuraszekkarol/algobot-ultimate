@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Dane: cache surowych plików i duży CSV (odtwarzalne skryptami z data/)
+data/raw/
+data/gpw_daily_2010_2026.csv
+data/gpw_daily_2010_2026_clean.csv
